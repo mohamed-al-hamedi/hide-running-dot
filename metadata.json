@@ -1,0 +1,6 @@
+{
+  "uuid": "hide-running-dot@mohamed",
+  "name": "Hide Running Dot",
+  "description": "Hides the dot under running apps in the app grid",
+  "shell-version": ["50"]
+}
